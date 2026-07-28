@@ -1,0 +1,49 @@
+application:
+  name: Customer Portal
+  description: Internet-facing application for customer account management.
+
+  owner:
+    business: Digital Banking
+    technical: Platform Engineering
+
+  business_criticality: High
+
+  deployment:
+    cloud: Azure
+    kubernetes: AKS
+    internet_facing: true
+
+  technology:
+    frontend:
+      - React
+
+    backend:
+      - Spring Boot
+
+    database:
+      - PostgreSQL
+
+    cache:
+      - Redis
+
+  authentication:
+    identity_provider:
+      - Azure Active Directory
+
+    methods:
+      - MFA
+      - OAuth2
+
+  sensitive_data:
+    - Customer PII
+    - Payment Information
+    - Account Details
+
+  external_integrations:
+    - Stripe
+    - SendGrid
+
+  environments:
+    - Development
+    - Test
+    - Production
